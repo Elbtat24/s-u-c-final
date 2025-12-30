@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>الأسبوع 03 — Creating Computer (Babbage &amp; Lovelace) | منصة بطوط التعليمية</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <div class="title">منصة بطوط التعليمية</div>
+        <div class="subtitle">
+          <span class="lang ar">ملخصات + أسئلة وأجوبة</span>
+          <span class="lang en">Summaries + Q&amp;A</span>
+        </div>
+      </div>
+
+      <div class="lang-toggle">
+        <span class="badge">
+          <span class="lang ar">جاهز للمذاكرة + للطباعة</span>
+          <span class="lang en">Study-ready + printable</span>
+        </span>
+        <button id="langBtn" class="toggle" type="button" aria-label="Switch to English">English</button>
+      </div>
+    </div>
+
+    <div class="hero">
+      <h1>
+        <span class="lang ar">الأسبوع 03 — Creating Computer (Babbage &amp; Lovelace)</span>
+        <span class="lang en">Week 03 — Creating Computer (Babbage &amp; Lovelace)</span>
+      </h1>
+      <p>
+        <span class="lang ar">HUM232: History of Computing</span>
+        <span class="lang en">HUM232: History of Computing</span>
+      </p>
+      <div class="meta">
+        <span>
+          <span class="lang ar">الملف: <strong>HUM232_Week-03_Creating_Computer.pdf</strong></span>
+          <span class="lang en">File: <strong>HUM232_Week-03_Creating_Computer.pdf</strong></span>
+        </span>
+        <span>•</span>
+        <a href="index.html">
+          <span class="lang ar">رجوع للصفحة الرئيسية</span>
+          <span class="lang en">Back to home</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>
+        <span class="lang ar">ملخص المحاضرة (نِقَط مركّزة + معلومات زيادة)</span>
+        <span class="lang en">Lecture summary (bullet points + extra context)</span>
+      </h2>
+      <p class="kicker">
+        <span class="lang ar">الفكرة: نفهم “ليه؟ وإزاي؟” مش بس نحفظ.</span>
+        <span class="lang en">Goal: understand “why/how”, not just memorize.</span>
+      </p>
+
+      <div class="lang ar">
+        <section>
+          <h3>الهدف من المحاضرة</h3>
+          <ul><li>التركيز على الانتقال من “آلة حساب” إلى “آلة عامة قابلة للبرمجة”.</li>
+<li>نغطي Babbage وAda Lovelace وإزاي أفكارهم سبقت زمانهم.</li></ul>
+          <div class="note">دي حلقة وصل مهمة بين الميكانيكا وفكرة البرمجة.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Babbage: المشكلة</h3>
+          <ul><li>الجداول الرياضية/الملاحية كانت مليانة أخطاء بسبب الحساب اليدوي والنسخ.</li>
+<li>كان عايز آلة أدق وتطبع النتائج لتقليل الخطأ البشري.</li></ul>
+          <div class="note">ومن هنا جاء Difference Engine.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Difference Engine: الفكرة التقنية</h3>
+          <ul><li>تعتمد على finite differences: تكرار الجمع بدل عمليات أعقد.</li>
+<li>بتُنتج جداول جاهزة، وتقلّل أخطاء النسخ.</li>
+<li>قيمة الفكرة: اختزال التعقيد لخطوات بسيطة.</li></ul>
+          <div class="note">الجمع كعملية واحدة ممكن يبني نتائج كبيرة إذا صممت النظام صح.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Analytical Engine: تصور كمبيوتر قابل للبرمجة</h3>
+          <ul><li>آلة عامة: مش لمهمة واحدة.</li>
+<li>Mill (معالجة) + Store (ذاكرة) + إدخال/إخراج.</li>
+<li>Punched cards كتعليمات.</li>
+<li>مفاهيم: branching + loops + نتائج وسيطة.</li></ul>
+          <div class="note">تخيل CPU + RAM + I/O بس في القرن 19.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Ada Lovelace: الدور والرؤية</h3>
+          <ul><li>كتبت Notes موسعة مش مجرد ترجمة.</li>
+<li>قدّمت خوارزمية لحساب Bernoulli numbers (Note G).</li>
+<li>رؤية مبكرة: الآلة تعالج رموز مش بس أرقام.</li>
+<li>ملاحظة مهمة: الآلة لا تبتكر؛ تنفّذ ما يُكتب لها.</li></ul>
+          <div class="note">عشان كده تُعتبر أول مبرمجة في التاريخ.</div>
+        </section>
+      </div>
+
+      <div class="lang en">
+        <section>
+          <h3>Lecture goal</h3>
+          <ul><li>Focus on the shift from a “calculator” to a general programmable machine.</li>
+<li>Study Charles Babbage and Ada Lovelace and why their ideas were far ahead of their time.</li></ul>
+          <div class="note">This lecture is a key bridge from mechanics to programmability.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Babbage: the problem he tried to solve</h3>
+          <ul><li>Mathematical and navigation tables were error-prone due to manual computation and copying.</li>
+<li>He wanted a machine that was more accurate and could print results to reduce human error.</li></ul>
+          <div class="note">That motivation led to the Difference Engine.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Difference Engine: the technical idea</h3>
+          <ul><li>Uses finite differences: repeated addition instead of harder operations.</li>
+<li>Aimed to produce reliable printed tables and reduce transcription mistakes.</li>
+<li>Big lesson: reduce complex problems into simple repeatable steps.</li></ul>
+          <div class="note">One basic operation (addition) can produce powerful results with the right design.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Analytical Engine: a programmable computer concept</h3>
+          <ul><li>General-purpose: not tied to a single task.</li>
+<li>Mill (processor) + Store (memory) + input/output mechanisms.</li>
+<li>Punched cards as the instruction medium.</li>
+<li>Early programming ideas: branching, loops, and intermediate storage.</li></ul>
+          <div class="note">It reads like CPU + RAM + I/O—just in 19th-century hardware.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Ada Lovelace: role and vision</h3>
+          <ul><li>Wrote extensive notes (not just a translation).</li>
+<li>Published an algorithm for Bernoulli numbers (Note G).</li>
+<li>Saw the machine as a symbol manipulator, not only a number calculator.</li>
+<li>Important point: the machine does not invent; it executes instructions.</li></ul>
+          <div class="note">That’s why she is often called the first programmer.</div>
+        </section>
+      </div>
+
+      <hr class="sep" />
+      <h2>
+        <span class="lang ar">15 سؤال بالمفاتيح (أسئلة حلوة + إجابات نموذجية)</span>
+        <span class="lang en">15 questions (great prompts + model answers)</span>
+      </h2>
+
+      <div class="qa-wrap lang ar">
+        <details class="qa">
+          <summary><span>س1: ليه Babbage عمل Difference Engine؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> لتقليل الأخطاء البشرية في الجداول الحسابية والملاحية الناتجة عن العمل اليدوي.</div>
+        </details>
+<details class="qa">
+          <summary><span>س2: إيه معنى finite differences؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> طريقة تخليك تحسب قيم باستخدام تكرار الجمع بدل عمليات أعقد.</div>
+        </details>
+<details class="qa">
+          <summary><span>س3: اختيار: أدق وصف لـ Difference Engine؟ (أ) آلة عامة (ب) آلة جداول تعتمد على الجمع (ج) بروتوكول شبكات (د) لغة</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> الإجابة: (ب).</div>
+        </details>
+<details class="qa">
+          <summary><span>س4: ليه اعتماد الآلة على “الجمع” فقط مش عيب؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> لأنه تبسيط هندسي: تحويل المسألة لعمليات بسيطة يقلل التعقيد والأعطال.</div>
+        </details>
+<details class="qa">
+          <summary><span>س5: إيه اللي يثبت إن تصميم Babbage كان عملي؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> بناء نموذج عامل سنة 1991 من رسوماته وأثبت صحة التصميم.</div>
+        </details>
+<details class="qa">
+          <summary><span>س6: اشرح Mill و Store.</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> Mill = المعالجة/الحساب (CPU). Store = التخزين (Memory).</div>
+        </details>
+<details class="qa">
+          <summary><span>س7: ليه punched cards مهمة؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> لأنها فصلت البرنامج عن العتاد وخلّت تغيير المهمة بتغيير البطاقات.</div>
+        </details>
+<details class="qa">
+          <summary><span>س8: صح/غلط: Analytical Engine هدفها طباعة جداول فقط.</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> غلط، ده أقرب لـ Difference Engine؛ Analytical Engine كانت عامة قابلة للبرمجة.</div>
+        </details>
+<details class="qa">
+          <summary><span>س9: إيه معنى branching و loops؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> Branching = قرار بشرط (If). Loops = تكرار خطوات. دول بيزودوا مرونة البرنامج.</div>
+        </details>
+<details class="qa">
+          <summary><span>س10: إيه مساهمة Ada الأساسية؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> Notes موسعة + أول خوارزمية منشورة (Bernoulli numbers).</div>
+        </details>
+<details class="qa">
+          <summary><span>س11: ليه Ada شافت الآلة كمعالجة رموز؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> لأنها توقعت إمكانية التعامل مع أنماط/رموز مش مجرد أرقام.</div>
+        </details>
+<details class="qa">
+          <summary><span>س12: إزاي Jacquard loom أثّر على Analytical Engine؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> قدّم نموذج بطاقات مثقوبة كتعليمات للتحكم في السلوك.</div>
+        </details>
+<details class="qa">
+          <summary><span>س13: مثال يوضح آلة خاصة vs آلة عامة.</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> Difference Engine خاصة للجداول؛ Analytical Engine عامة بتغيير التعليمات.</div>
+        </details>
+<details class="qa">
+          <summary><span>س14: لو عندك Store بدون Mill إيه المشكلة؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> تخزين بدون معالجة—مش هتعرف تحسب أو تنفّذ عمليات.</div>
+        </details>
+<details class="qa">
+          <summary><span>س15: ليه أفكارهم اتأخرت؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> تقنيات التصنيع والتمويل وقتها ماكانتوش كافية لمشروع ضخم بالدقة المطلوبة.</div>
+        </details>
+      </div>
+
+      <div class="qa-wrap lang en">
+        <details class="qa">
+          <summary><span>Q1: Why did Babbage design the Difference Engine?</span></summary>
+          <div class="answer"><strong>Answer:</strong> To reduce human errors in mathematical/navigation tables caused by manual computation and copying.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q2: What does “finite differences” mean here?</span></summary>
+          <div class="answer"><strong>Answer:</strong> A method that computes values through repeated addition instead of harder operations.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q3: Multiple choice: the best description of the Difference Engine is… (A) general-purpose computer (B) table-making machine using addition (C) networking protocol (D) programming language</span></summary>
+          <div class="answer"><strong>Answer:</strong> Answer: (B).</div>
+        </details>
+<details class="qa">
+          <summary><span>Q4: Why isn’t relying mainly on addition a weakness?</span></summary>
+          <div class="answer"><strong>Answer:</strong> It’s an engineering strategy: reducing a task to simple operations lowers complexity and failure risk.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q5: What suggests Babbage’s design was feasible?</span></summary>
+          <div class="answer"><strong>Answer:</strong> A working model was built in 1991 from his drawings, confirming the design.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q6: Explain the Mill and the Store in simple terms.</span></summary>
+          <div class="answer"><strong>Answer:</strong> Mill = processing/calculation (CPU). Store = storage (memory).</div>
+        </details>
+<details class="qa">
+          <summary><span>Q7: Why were punched cards important?</span></summary>
+          <div class="answer"><strong>Answer:</strong> They separated instructions from hardware—changing tasks by changing cards.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q8: True/False: the Analytical Engine was mainly for printing tables.</span></summary>
+          <div class="answer"><strong>Answer:</strong> False. That goal fits the Difference Engine more; the Analytical Engine was general-purpose.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q9: What do branching and loops mean?</span></summary>
+          <div class="answer"><strong>Answer:</strong> Branching = conditional decision (if). Loops = repeating steps. Both enable flexible programs.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q10: What was Ada Lovelace’s key contribution?</span></summary>
+          <div class="answer"><strong>Answer:</strong> Extensive notes plus a published algorithm (Bernoulli numbers).</div>
+        </details>
+<details class="qa">
+          <summary><span>Q11: Why did Ada view the machine as symbol manipulation?</span></summary>
+          <div class="answer"><strong>Answer:</strong> She anticipated that it could operate on patterns/symbols, not only numbers.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q12: How did the Jacquard loom influence the Analytical Engine?</span></summary>
+          <div class="answer"><strong>Answer:</strong> It inspired using punched cards as instruction control.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q13: Give an example of special-purpose vs general-purpose.</span></summary>
+          <div class="answer"><strong>Answer:</strong> Difference Engine: special-purpose (tables). Analytical Engine: general-purpose (programmable).</div>
+        </details>
+<details class="qa">
+          <summary><span>Q14: What’s missing if you have the Store without the Mill?</span></summary>
+          <div class="answer"><strong>Answer:</strong> You can store data but can’t process it—no computation.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q15: Why were their ideas slow to spread?</span></summary>
+          <div class="answer"><strong>Answer:</strong> Manufacturing precision, resources, and funding were insufficient for such a large, precise machine at the time.</div>
+        </details>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span class="lang ar">© منصة بطوط التعليمية — بالتوفيق 🌿</span>
+      <span class="lang en">© Batoot Educational Platform — good luck 🌿</span>
+    </div>
+  </div>
+
+  <script src="lang.js"></script>
+</body>
+</html>

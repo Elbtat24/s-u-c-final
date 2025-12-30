@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>الأسبوع 02 — Creating Computer | منصة بطوط التعليمية</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <div class="title">منصة بطوط التعليمية</div>
+        <div class="subtitle">
+          <span class="lang ar">ملخصات + أسئلة وأجوبة</span>
+          <span class="lang en">Summaries + Q&amp;A</span>
+        </div>
+      </div>
+
+      <div class="lang-toggle">
+        <span class="badge">
+          <span class="lang ar">جاهز للمذاكرة + للطباعة</span>
+          <span class="lang en">Study-ready + printable</span>
+        </span>
+        <button id="langBtn" class="toggle" type="button" aria-label="Switch to English">English</button>
+      </div>
+    </div>
+
+    <div class="hero">
+      <h1>
+        <span class="lang ar">الأسبوع 02 — Creating Computer</span>
+        <span class="lang en">Week 02 — Creating Computer</span>
+      </h1>
+      <p>
+        <span class="lang ar">HUM232: History of Computing</span>
+        <span class="lang en">HUM232: History of Computing</span>
+      </p>
+      <div class="meta">
+        <span>
+          <span class="lang ar">الملف: <strong>HUM232_Week-02_Creating_Computer.pdf</strong></span>
+          <span class="lang en">File: <strong>HUM232_Week-02_Creating_Computer.pdf</strong></span>
+        </span>
+        <span>•</span>
+        <a href="index.html">
+          <span class="lang ar">رجوع للصفحة الرئيسية</span>
+          <span class="lang en">Back to home</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>
+        <span class="lang ar">ملخص المحاضرة (نِقَط مركّزة + معلومات زيادة)</span>
+        <span class="lang en">Lecture summary (bullet points + extra context)</span>
+      </h2>
+      <p class="kicker">
+        <span class="lang ar">الفكرة: نفهم “ليه؟ وإزاي؟” مش بس نحفظ.</span>
+        <span class="lang en">Goal: understand “why/how”, not just memorize.</span>
+      </p>
+
+      <div class="lang ar">
+        <section>
+          <h3>الفكرة العامة للمحاضرة</h3>
+          <ul><li>تاريخ الحوسبة بدأ باحتياج الإنسان إنه يعدّ، يقيس، ويسجّل معلومات بدقة.</li>
+<li>أي “كمبيوتر” = تمثيل بيانات + خطوات/خوارزمية + أداة تنفّذ.</li>
+<li>خط التطور: أدوات بدائية → آلات حساب → فكرة البرمجة → أجهزة كهروميكانيكية → إلكترونية.</li></ul>
+          <div class="note">خليك مركز: نفس الأفكار (تمثيل، أتمتة، برمجة) بتتكرر عبر الزمن بأشكال مختلفة.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Ancient &amp; Classical Computing (قديم/كلاسيكي)</h3>
+          <ul><li>أنظمة العدّ المبكرة: الحصى، العُقد، العلامات (tally marks) لتوثيق الكميات.</li>
+<li>المِعداد Abacus (~3000 ق.م): حساب سريع بالخرز/الأعمدة وانتشر في حضارات متعددة.</li>
+<li>الأرقام الهندية-العربية + الصفر (حوالي القرن 6 م): نقلت الحساب لنظام موضعي يسهل العمليات.</li></ul>
+          <div class="note">النظام الموضعي + الصفر = أساس كتابة أرقام كبيرة وحسابها بسهولة.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Early Modern Calculation (الحديث المبكر)</h3>
+          <ul><li>1614: لوغاريتمات Napier: تحويل الضرب/القسمة إلى جمع/طرح لتبسيط الحساب.</li>
+<li>1620s–1630s: أدوات زي Gunter scale ثم Slide Rule لخدمة الهندسة والقياس.</li>
+<li>1642–1673: Pascaline ثم تطوير Leibniz لآلات ميكانيكية تنفّذ عمليات حسابية بطريقة منظمة.</li></ul>
+          <div class="note">الفكرة: تحويل الحساب لحركة ميكانيكية بدل جهد ذهني فقط.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>القرن 19: نحو البرمجة</h3>
+          <ul><li>Jacquard Loom (1804): بطاقات مثقوبة تتحكم في النمط—تمهيد لفكرة التعليمات المخزنة.</li>
+<li>Babbage &amp; Lovelace: انتقال الفكر من آلة حساب لآلة عامة قابلة للبرمجة.</li>
+<li>Boole (1854): منطق ثنائي (True/False) مهم للتفكير الحسابي والدوائر الرقمية لاحقًا.</li></ul>
+          <div class="note">هنا بدأ “البرنامج” يبقى منفصل عن “الآلة”.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Electromechanical → Electronic (من كهروميكانيكي لإلكتروني)</h3>
+          <ul><li>الكهروميكانيكي: ريلايات + كهرباء لتحريك أجزاء—أسرع من الميكانيكي البحت.</li>
+<li>ENIAC (1945): كمبيوتر إلكتروني عام الغرض بالأنابيب المفرغة—قفزة سرعة ضخمة.</li>
+<li>Stored-program concept: تخزين البرنامج في الذاكرة لتسهيل البرمجة بدل إعادة التوصيل.</li></ul>
+          <div class="note">بدل ما تغيّر الجهاز عشان المهمة… بتغيّر البرنامج.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Themes &amp; Legacy (ثيمات وإرث)</h3>
+          <ul><li>Representation: تمثيل البيانات هو القلب.</li>
+<li>Automation: تقليل تدخل الإنسان وتقليل الخطأ.</li>
+<li>Programmability: نفس الجهاز لمهام كثيرة بتغيير التعليمات.</li>
+<li>Abstraction/Miniaturization: تجريد أعلى + أجهزة أصغر وأسرع.</li></ul>
+          <div class="note">لو فهمت الثيمات دي هتربط أي اختراع جديد بسلسلة التاريخ.</div>
+        </section>
+      </div>
+
+      <div class="lang en">
+        <section>
+          <h3>Big picture</h3>
+          <ul><li>Computing history started from human needs: counting, measuring, and recording information accurately.</li>
+<li>Any “computer” = data representation + a procedure/algorithm + a tool that executes it.</li>
+<li>Main path: primitive aids → calculators → programmability → electromechanical machines → electronic computers.</li></ul>
+          <div class="note">Key idea: the same themes (representation, automation, programmability) keep repeating in new forms.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Ancient &amp; classical computing</h3>
+          <ul><li>Early counting systems: stones, knots, tally marks—used to track quantities.</li>
+<li>Abacus (~3000 BCE): fast calculation using beads/rods across multiple civilizations.</li>
+<li>Hindu–Arabic numerals + zero (~6th century CE): enabled positional notation and made arithmetic far easier.</li></ul>
+          <div class="note">Positional notation + zero are foundational for writing and computing with large numbers.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Early modern calculation</h3>
+          <ul><li>1614: Napier’s logarithms simplified multiplication/division into addition/subtraction.</li>
+<li>1620s–1630s: tools like Gunter’s scale and the slide rule supported engineering computation.</li>
+<li>1642–1673: Pascal’s and Leibniz’s mechanical calculators formalized arithmetic as repeatable machine steps.</li></ul>
+          <div class="note">Core pattern: turn mental work into reliable mechanical steps.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>19th century: toward programmability</h3>
+          <ul><li>Jacquard loom (1804): punched cards controlled patterns—an early “stored instructions” idea.</li>
+<li>Babbage &amp; Lovelace: shift from single-purpose calculation to the concept of a general programmable machine.</li>
+<li>Boole (1854): binary logic (True/False) became the basis for later digital reasoning and circuits.</li></ul>
+          <div class="note">Here, “the program” becomes distinct from “the machine.”</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Electromechanical → electronic</h3>
+          <ul><li>Electromechanical era used relays and electricity to drive mechanisms—faster than purely mechanical devices.</li>
+<li>ENIAC (1945): a general-purpose electronic computer (vacuum tubes) with major speed gains.</li>
+<li>Stored-program concept: keep instructions in memory so tasks change by software, not rewiring.</li></ul>
+          <div class="note">Instead of changing hardware for each task… you change the program.</div>
+        </section>
+<hr class="sep">
+<section>
+          <h3>Recurring themes &amp; legacy</h3>
+          <ul><li>Representation: how information is encoded.</li>
+<li>Automation: reducing human effort and error.</li>
+<li>Programmability: one machine, many tasks via changing instructions.</li>
+<li>Abstraction &amp; miniaturization: higher-level thinking and smaller/faster hardware.</li></ul>
+          <div class="note">If you master these themes, you can connect any new invention to the bigger timeline.</div>
+        </section>
+      </div>
+
+      <hr class="sep" />
+      <h2>
+        <span class="lang ar">15 سؤال بالمفاتيح (أسئلة حلوة + إجابات نموذجية)</span>
+        <span class="lang en">15 questions (great prompts + model answers)</span>
+      </h2>
+
+      <div class="qa-wrap lang ar">
+        <details class="qa">
+          <summary><span>س1: ليه ظهور الصفر والأرقام الهندية-العربية نقطة تحوّل؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> لأنه قدّم نظام موضعي يسهل كتابة أعداد كبيرة وإجراء عمليات معقدة، والصفر عنصر أساسي في التمثيل.</div>
+        </details>
+<details class="qa">
+          <summary><span>س2: قارن بين Abacus و Slide Rule من حيث فكرة التشغيل.</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> المعداد يمثل الكميات ويُجري عمليات مباشرة؛ الـSlide Rule يستخدم اللوغاريتمات لتحويل الضرب/القسمة لجمع/طرح تقريبي.</div>
+        </details>
+<details class="qa">
+          <summary><span>س3: إيه فكرة لوغاريتمات Napier؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> تحويل عمليات صعبة (ضرب/قسمة) لعمليات أبسط (جمع/طرح) باستخدام خواص اللوغاريتم.</div>
+        </details>
+<details class="qa">
+          <summary><span>س4: ليه Jacquard Loom مهم لفكرة “البرمجة”؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> لأنه استخدم بطاقات مثقوبة كتعليمات قابلة للتبديل—فصل التعليمات عن الآلة.</div>
+        </details>
+<details class="qa">
+          <summary><span>س5: Boole قدّم إيه سنة 1854؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> منطق ثنائي (صح/غلط) لبناء قرارات وخطوات منطقية—أساس للدوائر الرقمية لاحقًا.</div>
+        </details>
+<details class="qa">
+          <summary><span>س6: اختيار من متعدد: ENIAC ارتبط بسنة؟ (أ) 1844 (ب) 1945 (ج) 1983 (د) 1804</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> الإجابة: (ب) 1945.</div>
+        </details>
+<details class="qa">
+          <summary><span>س7: صح/غلط: Pascaline كانت تدعم الضرب والقسمة بكفاءة عالية.</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> غلط. Pascaline للجمع/الطرح أساسًا، وLeibniz قدّم تطويرات لعمليات أوسع.</div>
+        </details>
+<details class="qa">
+          <summary><span>س8: إيه معنى Programmability ببساطة؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> إن نفس الجهاز يعمل مهام مختلفة بتغيير التعليمات بدل تغيير الجهاز.</div>
+        </details>
+<details class="qa">
+          <summary><span>س9: ليه الانتقال للكهروميكانيكي كان مهم؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> لأنه أدخل الكهرباء والريلايات فرفع السرعة والاعتمادية مقارنة بالميكانيكي البحت.</div>
+        </details>
+<details class="qa">
+          <summary><span>س10: ادّي مثال على Representation في تاريخ الحوسبة.</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> تمثيل العدد بحبات على المعداد، أو بالأرقام الموضعية، أو لاحقًا بنبضات ثنائية.</div>
+        </details>
+<details class="qa">
+          <summary><span>س11: ليه البشر احتاجوا أدوات حساب؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> لتقليل الخطأ وتنظيم التجارة والقياس والضرائب والفلك… إلخ.</div>
+        </details>
+<details class="qa">
+          <summary><span>س12: الفرق بين آلة حساب وكمبيوتر عام الغرض؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> آلة الحساب محدودة الوظائف؛ الكمبيوتر العام قابل للبرمجة ويؤدي مهام متنوعة.</div>
+        </details>
+<details class="qa">
+          <summary><span>س13: رتّب: Napier’s logs – Abacus – ENIAC – Pascaline.</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> Abacus → Napier’s logs → Pascaline → ENIAC.</div>
+        </details>
+<details class="qa">
+          <summary><span>س14: لو عندك آلة جمع فقط، إيه اللي يخليها أقرب لكمبيوتر؟</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> إضافة ذاكرة وتسلسل أوامر وشروط وتكرار بحيث تنفّذ مهام مختلفة ببرنامج.</div>
+        </details>
+<details class="qa">
+          <summary><span>س15: اشرح في 3 سطور فائدة “الثيمات المتكررة”.</span></summary>
+          <div class="answer"><strong>الإجابة:</strong> بدل حفظ تواريخ منفصلة، تفهم مسار التطور: تمثيل → أتمتة → برمجة → تجريد وتصغير. ده يساعدك تربط أي اختراع جديد بالتاريخ.</div>
+        </details>
+      </div>
+
+      <div class="qa-wrap lang en">
+        <details class="qa">
+          <summary><span>Q1: Why were zero and Hindu–Arabic numerals a major turning point?</span></summary>
+          <div class="answer"><strong>Answer:</strong> They enabled positional notation, making large numbers easy to write and complex arithmetic easier; zero is essential for representation.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q2: Compare the abacus and the slide rule in how they work.</span></summary>
+          <div class="answer"><strong>Answer:</strong> The abacus manipulates represented quantities directly; the slide rule uses logarithms to approximate multiplication/division via addition/subtraction.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q3: What is the key idea behind Napier’s logarithms?</span></summary>
+          <div class="answer"><strong>Answer:</strong> They transform hard operations (multiply/divide) into easier ones (add/subtract) using logarithmic properties.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q4: Why is the Jacquard loom important for “programmability”?</span></summary>
+          <div class="answer"><strong>Answer:</strong> It used punched cards as replaceable instructions—separating the “program” from the machine.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q5: What did Boole (1854) contribute to computing?</span></summary>
+          <div class="answer"><strong>Answer:</strong> Binary logic (true/false) for building decisions and logical steps—later fundamental to digital circuits.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q6: Multiple choice: ENIAC is associated with which year? (A) 1844 (B) 1945 (C) 1983 (D) 1804</span></summary>
+          <div class="answer"><strong>Answer:</strong> Answer: (B) 1945.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q7: True/False: The Pascaline efficiently supported multiplication and division.</span></summary>
+          <div class="answer"><strong>Answer:</strong> False. It mainly handled addition/subtraction; Leibniz later expanded capabilities.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q8: What does “programmability” mean in simple terms?</span></summary>
+          <div class="answer"><strong>Answer:</strong> One machine can perform many tasks by changing instructions instead of changing the machine itself.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q9: Why was the move to electromechanical machines important?</span></summary>
+          <div class="answer"><strong>Answer:</strong> Electricity and relays increased speed and reliability compared to purely mechanical devices.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q10: Give an example of “representation” in computing history.</span></summary>
+          <div class="answer"><strong>Answer:</strong> Representing numbers with abacus beads, positional digits, or later binary electrical pulses.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q11: Why did people need calculating tools in the first place?</span></summary>
+          <div class="answer"><strong>Answer:</strong> To reduce errors and manage trade, measurement, taxation, astronomy, and record-keeping.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q12: What’s the difference between a calculator and a general-purpose computer?</span></summary>
+          <div class="answer"><strong>Answer:</strong> A calculator is limited to specific operations; a general-purpose computer is programmable and supports many tasks.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q13: Order these from oldest to newest: Napier’s logs – Abacus – ENIAC – Pascaline.</span></summary>
+          <div class="answer"><strong>Answer:</strong> Abacus → Napier’s logs → Pascaline → ENIAC.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q14: If you only had a machine that can add, what would make it more like a computer?</span></summary>
+          <div class="answer"><strong>Answer:</strong> Add memory and control flow (sequencing, conditions, loops) so it can run different programs.</div>
+        </details>
+<details class="qa">
+          <summary><span>Q15: In 3 lines: how do “recurring themes” help you study computing history?</span></summary>
+          <div class="answer"><strong>Answer:</strong> They replace memorizing isolated dates with a storyline: representation → automation → programmability → abstraction/miniaturization, letting you connect new inventions to the timeline.</div>
+        </details>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span class="lang ar">© منصة بطوط التعليمية — بالتوفيق 🌿</span>
+      <span class="lang en">© Batoot Educational Platform — good luck 🌿</span>
+    </div>
+  </div>
+
+  <script src="lang.js"></script>
+</body>
+</html>
